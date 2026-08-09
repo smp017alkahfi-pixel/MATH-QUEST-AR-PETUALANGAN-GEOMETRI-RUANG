@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Math-Quest AR: Petualangan Geometri Ruang</title>
+    <!-- Tailwind CSS CDN untuk styling yang cepat dan responsif -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-slate-100 min-h-screen flex flex-col justify-between">
+
+    <!-- Header / Navbar -->
+    <header class="bg-slate-800 border-b border-slate-700 sticky top-0 z-50">
+        <div class="max-w-4xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <span class="bg-indigo-600 text-white font-bold p-2 rounded-xl text-lg shadow-lg">🚀</span>
+                <div>
+                    <h1 class="font-bold text-lg text-indigo-400">Math-Quest AR</h1>
+                    <p class="text-xs text-slate-400">Multimedia Matematika SMP</p>
+                </div>
+            </div>
+            <span class="text-xs bg-indigo-500/20 text-indigo-300 px-3 py-1.5 rounded-full border border-indigo-500/30 font-medium">Kelas VIII SMP</span>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="max-w-4xl mx-auto px-4 py-6 w-full space-y-6">
+
+        <!-- Welcome Banner -->
+        <section class="bg-gradient-to-r from-indigo-900 via-slate-800 to-slate-800 border border-indigo-500/30 rounded-2xl p-6 shadow-xl relative overflow-hidden">
+            <div class="relative z-10">
+                <span class="text-xs font-semibold uppercase tracking-wider text-indigo-400 bg-indigo-950/80 px-3 py-1 rounded-md border border-indigo-500/20">Draf Produk Pembelajaran</span>
+                <h2 class="text-2xl font-bold mt-2 text-white">"MATH-QUEST AR: PETUALANGAN GEOMETRI RUANG"</h2>
+                <p class="text-sm text-slate-300 mt-2">Media Augmented Reality & LKPD Interaktif Berbasis Gamifikasi untuk Siswa Kelas VIII SMP.</p>
+                <div class="mt-4 pt-4 border-t border-slate-700/60 flex flex-wrap gap-4 text-xs text-slate-300">
+                    <div><strong>Mata Kuliah:</strong> Multimedia Matematika</div>
+                    <div><strong>Program Studi:</strong> Pendidikan Matematika</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Pilihan Materi / Fitur -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <!-- Pilihan Materi Bangun Ruang -->
+            <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-5 shadow-md flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center space-x-2 text-indigo-400 font-semibold mb-2">
+                        <span>📦</span>
+                        <h3>Pilih Modul Bangun Ruang</h3>
+                    </div>
+                    <p class="text-xs text-slate-400 mb-4">Eksplorasi unsur, jaring-jaring, luas permukaan, dan volume.</p>
+                    <div class="grid grid-cols-2 gap-2">
+                        <button onclick="alert('Memuat modul Kubus & Balok 3D...')" class="bg-slate-700 hover:bg-indigo-600 text-slate-200 hover:text-white text-xs font-medium py-2.5 px-3 rounded-xl transition">Kubus & Balok</button>
+                        <button onclick="alert('Memuat modul Prisma 3D...')" class="bg-slate-700 hover:bg-indigo-600 text-slate-200 hover:text-white text-xs font-medium py-2.5 px-3 rounded-xl transition">Prisma</button>
+                        <button onclick="alert('Memuat modul Limas 3D...')" class="bg-slate-700 hover:bg-indigo-600 text-slate-200 hover:text-white text-xs font-medium py-2.5 px-3 rounded-xl transition">Limas</button>
+                        <button onclick="alert('Modul Sisi Lengkung akan hadir di pengembangan lanjutan!')" class="bg-slate-700/50 text-slate-500 text-xs font-medium py-2.5 px-3 rounded-xl cursor-not-allowed">Sisi Lengkung (Segera)</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fitur Utama & AR Scanner -->
+            <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-5 shadow-md flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center space-x-2 text-indigo-400 font-semibold mb-2">
+                        <span>📷</span>
+                        <h3>AR Scanner & Misi</h3>
+                    </div>
+                    <p class="text-xs text-slate-400 mb-4">Pindai marker pada LKPD untuk memunculkan objek 3D secara virtual.</p>
+                </div>
+                <button onclick="alert('Mengaktifkan kamera perangkat untuk pemindaian AR Marker...')" class="w-full bg-indigo-600 hover:bg-indigo-500 text-white font-medium text-sm py-3 px-4 rounded-xl shadow-lg transition flex items-center justify-center space-x-2">
+                    <span>✨</span>
+                    <span>Mulai AR Scanner</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- Contoh LKPD Interaktif (Lampiran 2) -->
+        <section class="bg-slate-800 border border-slate-700 rounded-2xl p-6 shadow-md space-y-4">
+            <div class="flex items-center space-x-2 text-indigo-400 font-semibold">
+                <span>📝</span>
+                <h3>LKPD Interaktif: Misi Kontekstual</h3>
+            </div>
+            <div class="bg-slate-900/60 border border-slate-700/60 rounded-xl p-4 text-sm space-y-3">
+                <p class="font-medium text-slate-200">Aktivitas 1: Menghitung Volume Kemasan Produk Makanan Tradisional (Limas Segi Empat)</p>
+                <p class="text-xs text-slate-300 leading-relaxed">
+                    Sebuah industri rumah tangga memproduksi kemasan kue tradisional berbentuk limas segiempat beraturan dengan panjang sisi alas <strong>6 cm</strong> dan tinggi limas <strong>10 cm</strong>.
+                </p>
+                <div class="bg-slate-800 p-3 rounded-lg border border-slate-700 text-xs space-y-1 text-slate-300">
+                    <p>• Rumus Volume Limas: $V = \frac{1}{3} \times Luas~Alas \times Tinggi$</p>
+                    <p>• Biaya Karton: Rp50 per $cm^{2}$</p>
+                </div>
+                <div class="pt-2">
+                    <label class="block text-xs font-medium text-slate-400 mb-1">Masukkan Hasil Perhitungan Total Biaya (Rp):</label>
+                    <div class="flex gap-2">
+                        <input type="number" placeholder="Contoh: 15000" class="bg-slate-900 border border-slate-700 rounded-xl px-3 py-2 text-xs text-white w-full focus:outline-none focus:border-indigo-500">
+                        <button onclick="alert('Jawaban disimpan! Silakan cek kecocokan dengan sistem AR.')" class="bg-slate-700 hover:bg-indigo-600 text-white text-xs font-medium px-4 py-2 rounded-xl transition">Kirim</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-800 border-t border-slate-700 mt-12 py-4 text-center text-xs text-slate-400">
+        <p>Math-Quest AR &copy; 2026 &bull; Draf Project Tengah Semester Multimedia Matematika</p>
+    </footer>
+
+</body>
+</html>
